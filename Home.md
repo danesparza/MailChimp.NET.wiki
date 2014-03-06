@@ -3,8 +3,7 @@ Welcome to the MailChimp.NET wiki!
 ## # **Steps:**
 * _1.Download the zip file._
 * _2.Extract the file inside._
-* _3.Find the MailChimp.sln file and right click,_
-* _open with visual studio._
+* _3.Find the MailChimp.sln file and right click, open with visual studio.
 * _4 .After opening go to solution explorer and right click on solution._
 * _5.Click on Add and choose New Project._
 * _6.These will generate a new project._
