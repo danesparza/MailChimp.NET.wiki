@@ -9,4 +9,4 @@ Welcome to the MailChimp.NET wiki!
 6. These will generate a new project.
 7. Now right click on newly created project and add new item.
 8. A pop up will open and you can select a web form.
-9. After web form loads just go to reference of newly created project and add reference form the MailChimp and MailChimp Test.
+9. After web form loads just go to reference of newly created project and add reference form the MailChimp and MailChimp Test. 
