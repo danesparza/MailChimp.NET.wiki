@@ -1,5 +1,5 @@
 Welcome to the MailChimp.NET wiki!
-# **This steps are the simple way to use the mailChimp API 2.0 files in your project.As NuGet consists older version and deprecated MailChimp.**
+# **This steps are the simple way to use the MailChimp API 2.0 files in your project.As NuGet consists older version and deprecated MailChimp.**
 ## # **Steps:**
 * _1.Download the zip file._
 * _2.Extract the file inside._
