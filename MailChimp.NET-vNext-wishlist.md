@@ -10,5 +10,8 @@ It would be nice to use the [async / await](https://msdn.microsoft.com/en-us/lib
 ### Use Enums/Dates instead of Strings
 Where possible a function parameter should accept an Enum or a Date object instead of a String.
 
+### Remove dependency on an external JSON serializer
+ServiceStack.Text is a bit of a hassle for many devs.  We only support a specific version due to licensing restrictions, and considering we only use it for calling the service and JSON serialization and both of those things can be handled pretty nicely with native methods now in .NET -- we should be able to remove this dependency. 
+
 ### Switch from ServiceStack to Newtonsoft Json
 The latest version of ServiceStack.Text has a different license and the current version in use by Mailchimp.NET isn't maintained anymore. We should try to change the dependency of this library to Newtonsoft.Json.
