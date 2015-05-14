@@ -1,6 +1,12 @@
 # Overview
 This page contains a wishlist of features / functionality you'd like in the next version of the API client.  
 
+### Support the Mailchimp V3 API
+On May 5, 2015 Mailchimp announced a new version of their API.
+- Blog announcement: http://blog.mailchimp.com/announcing-mailchimp-api-v3-0/
+- Dev blog announcement: http://devs.mailchimp.com/blog/api-v3-0-officially-launched/
+- Documentation: http://kb.mailchimp.com/api
+
 ### .NET 4.x
 .NET 4.x includes several nice language enhancements and would make API development and maintenance a bit more friendly.
 
